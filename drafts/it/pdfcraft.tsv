@@ -346,8 +346,6 @@
 	Straighten pages scanned sideways or upside down
 	Straighten skewed text lines
 	Tesseract
-	1 line
-	3D model
 	A CMap maps a character code to a CID above 65535
 	A document script couldn't run: {detail}
 	A graphics state has a halftone phase (HTP)
@@ -401,10 +399,8 @@
 	Corrected text
 	Create PDF from Images
 	Creep:
-	Crop image
 	Custom calculation script:
 	Custom properties
-	Custom scale
 	Custom stamp
 	Custom stamps
 	Custom text
@@ -414,8 +410,6 @@
 	Digital IDs
 	Discard embedded search index
 	Discard external cross-references
-	Dock navigation rail on Left
-	Dock navigation rail on Right
 	Document view
 	Drop to add the files
 	Drop to open the files
@@ -425,14 +419,11 @@
 	Enter valid page numbers
 	Exporting
 	Files, numbered in this order
-	Flags
 	Form mode
-	Freehand-Highlight
 	From page
 	Full screen mode with menu bar
 	Held for a capture
 	Image optimization
-	Image resolution
 	Import bookmarks
 	In a folder I choose
 	Italic is determined by the selected document font
@@ -451,8 +442,6 @@
 	Move to another group
 	Moves each sheet's pages toward the fold by this much more than the sheet outside it, so the margins match once the booklet is folded and trimmed.
 	My stamps
-	New bookmarks from text styles
-	New bookmarks from text styles…
 	New group
 	New tab in group
 	No free file name for {name}
@@ -471,10 +460,8 @@
 	Page actions
 	Page navigation controls moved to the rail
 	Page navigation controls moved to the top bar
-	Page properties…
 	Page setup dialog is not available on this system.
 	Page text
-	Page {n}
 	Page {page}: {what}.
 	Page {} has a boundary smaller than 3 or larger than 14400 units
 	Page {} has transparency but no device-independent blending colour space or PDF/A output intent
@@ -491,12 +478,9 @@
 	Recognizing text
 	Redacted area
 	Remove from group
-	Remove {standard} identification
-	Reset side panels
 	Save changes to “{name}” before quitting?
 	Save copies
 	Search for
-	Search results
 	Select the text it should mark first
 	Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…
 	Separation colour spaces named {} differ in their alternate space or tint transform
@@ -527,7 +511,6 @@
 	The XMP property {property} in metadata stream {object} should have the value type {type}
 	The XMP property {property} in metadata stream {object}, written {written}, should have the value type {type}
 	The browser's print dialog decides copies, two-sided printing and colour.
-	The certificate of {} has critical extensions PdfCraft does not recognize, so it is not used to vouch for {}.
 	The creep moves the innermost sheet's pages too far for this many pages. Reduce Creep.
 	The dock does not allow that change to this panel
 	The document changed. Reopen Document Properties to edit the current version.
@@ -543,36 +526,27 @@
 	The prefix and suffix can have at most 128 characters, and no # or >>.
 	The printer's paper sizes are still being read
 	The re-read was cancelled; the words are unchanged
-	The signature's signed attributes have no content type, which CMS requires; it was read anyway.
-	The signature's signed attributes have no message digest, so the signature does not cover the document.
-	The signature's signed attributes name a content type other than data, so it is not a signature of the document.
 	The spot colour {} of a DeviceN colour space isn't in its Colorants dictionary
 	The start number must be at least 1.
-	The timestamp authority's certificate is not issued for time stamping.
 	The trailer has no file identifier (ID)
 	There is no document to print.
-	This document has no text to make bookmarks from.
 	This document lists no layers to show.
 	This field is read-only, so it can't be signed.
 	This script is too long to edit here ({kib} KiB); its start is shown. It is kept as it is.
 	This signature carries certification permissions, but the document does not name it as its certification, so it is checked as an approval signature.
-	This signature uses an RSA key shorter than 2048 bits, which is no longer considered strong enough for signatures. It still validates, but it should not be relied on.
 	To page
 	Toggle fit
 	Tool group
 	Toolbar
 	Unpin tab
-	Unspecified
 	Validation
 	Working
 	a Type 3 font has no widths, so its glyphs are spaced by their procedures
 	a colour couldn't be computed, so part of the page is painted in a fallback colour
 	an image's colour table is malformed, so it may be drawn wrongly or not at all
-	bold
 	couldn't number {name}: {e}
 	couldn't open {name}: {e}
 	couldn't read {name}: {e}
-	italic
 	locked field
 	part of the content isn't drawn
 	the copy {name} would replace an original
@@ -584,7 +558,6 @@
 	the range selects more than {limit} pages
 	to (of {n})
 	two copies would be named {name}
-	{font}, {size} pt
 	{list} and {last}
 	{name} (pinned)
 	{name} already exists
@@ -595,8 +568,6 @@
 	{name}: Click to collapse, right-click to edit
 	{name}: Click to expand
 	{n} pages have render warnings, page {page} first: {what}.
-review-suggestion	Replace text
-review-suggestion	Replacement text
 	100% (opaque)
 	3D model (PRC)
 	3D model (U3D)
@@ -639,7 +610,6 @@ review-suggestion	Replacement text
 	Fit: show the whole page inside the size
 	Footer excluded from text selection (% of page height)
 	Full screen fills the screen with one page at a time
-	General & Interface
 	Give these pages their own scale
 	Group name
 	Header and footer text
@@ -656,7 +626,6 @@ review-suggestion	Replacement text
 	Incomplete export: PdfCraft reached its limit for reading measurements. The file has {n}; any later ones are missing.
 	Inherit Zoom
 	Instead of {scale}
-	Invert middle-button drag
 	Items marked {chip} are not available yet.
 	Larger Thumbnails
 	Left margin
@@ -668,7 +637,6 @@ review-suggestion	Replacement text
 	MB
 	Match each page's orientation
 	More scales may match than are listed: the list is limited, and the search stops early in a document with very many scales.
-	Navigation rail side
 	New file, page {p}: {pct}% alike
 	No matching scale was found among the ones compared; the document has too many scales to compare them all.
 	No next view
@@ -682,7 +650,6 @@ review-suggestion	Replacement text
 	Only web (http, https) and email addresses open, and PdfCraft asks first, as for other links.
 	Open web and email addresses written in the page text
 	Optimizing… unembedding fonts
-	Page Properties
 	Page content
 	Page length
 	Page navigation controls
@@ -692,8 +659,6 @@ review-suggestion	Replacement text
 	Page {page}: {reading} {label}
 	Page {page}: {reason}
 	Pages {pages}
-	Panning or auto-scrolling with the middle (wheel) button moves the page the other way.
-	Paper size
 	PdfCraft can't show 3D models yet
 	PdfCraft reached its limit for reading measurements. Any later ones are not listed.
 	Picked picture
@@ -725,7 +690,6 @@ review-suggestion	Replacement text
 	Snapshot area
 	Supported files
 	Switch to a document tab first
-	Tab Order
 	Table cells
 	Text box actions
 	Text drawn as a clipping mask
@@ -755,9 +719,6 @@ review-suggestion	Replacement text
 	Turn off so that only Ctrl+L (⌘L on macOS) leaves full screen, as for a kiosk display.
 	Turn off to keep the page display, such as continuous scrolling, in full screen.
 	Unsupported measurements: {n}
-	Use Column Order
-	Use Document Structure
-	Use Row Order
 	Use an existing scale that matches
 	Vertical offset from centre
 	Which header and footer:

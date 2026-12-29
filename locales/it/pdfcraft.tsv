@@ -4172,8 +4172,6 @@ document scrollbar width	Wide	Larga
 	Straighten skewed text lines	Raddrizza le righe di testo inclinate
 	Tesseract	Tesseract
 
-	1 line	1 riga
-	3D model	Modello 3D
 	A CMap maps a character code to a CID above 65535	Una CMap associa un codice carattere a un CID superiore a 65535
 	A document script couldn't run: {detail}	Impossibile eseguire uno script del documento: {detail}
 	A graphics state has a halftone phase (HTP)	Uno stato grafico ha una fase di mezzatinta (HTP)
@@ -4227,10 +4225,8 @@ document scrollbar width	Wide	Larga
 	Corrected text	Testo corretto
 	Create PDF from Images	Crea PDF da immagini
 	Creep:	Compensazione piega:
-	Crop image	Ritaglia immagine
 	Custom calculation script:	Script di calcolo personalizzato:
 	Custom properties	Proprietà personalizzate
-	Custom scale	Scala personalizzata
 	Custom stamp	Timbro personalizzato
 	Custom stamps	Timbri personalizzati
 	Custom text	Testo personalizzato
@@ -4240,8 +4236,6 @@ document scrollbar width	Wide	Larga
 	Digital IDs	ID digitali
 	Discard embedded search index	Rimuovi indice di ricerca incorporato
 	Discard external cross-references	Rimuovi riferimenti incrociati esterni
-	Dock navigation rail on Left	Ancora la barra di navigazione a sinistra
-	Dock navigation rail on Right	Ancora la barra di navigazione a destra
 	Document view	Vista documento
 	Drop to add the files	Rilascia per aggiungere i file
 	Drop to open the files	Rilascia per aprire i file
@@ -4251,14 +4245,11 @@ document scrollbar width	Wide	Larga
 	Enter valid page numbers	Inserisci numeri di pagina validi
 	Exporting	Esportazione
 	Files, numbered in this order	File, numerati in quest'ordine
-	Flags	Flag
 	Form mode	Modalità modulo
-	Freehand-Highlight	Evidenziazione a mano libera
 	From page	Dalla pagina
 	Full screen mode with menu bar	Modalità a schermo intero con barra dei menu
 	Held for a capture	In attesa di un'acquisizione
 	Image optimization	Ottimizzazione immagini
-	Image resolution	Risoluzione immagine
 	Import bookmarks	Importa segnalibri
 	In a folder I choose	In una cartella a mia scelta
 	Italic is determined by the selected document font	Il corsivo dipende dal font del documento selezionato
@@ -4277,8 +4268,6 @@ document scrollbar width	Wide	Larga
 	Move to another group	Sposta in un altro gruppo
 	Moves each sheet's pages toward the fold by this much more than the sheet outside it, so the margins match once the booklet is folded and trimmed.	Sposta le pagine di ogni foglio verso la piega di questa quantità in più rispetto al foglio esterno, così i margini coincidono una volta piegato e rifilato l'opuscolo.
 	My stamps	I miei timbri
-	New bookmarks from text styles	Nuovi segnalibri dagli stili di testo
-	New bookmarks from text styles…	Nuovi segnalibri dagli stili di testo…
 	New group	Nuovo gruppo
 	New tab in group	Nuova scheda nel gruppo
 	No free file name for {name}	Nessun nome file libero per {name}
@@ -4297,10 +4286,8 @@ document scrollbar width	Wide	Larga
 	Page actions	Azioni pagina
 	Page navigation controls moved to the rail	Controlli di navigazione delle pagine spostati nella barra laterale
 	Page navigation controls moved to the top bar	Controlli di navigazione delle pagine spostati nella barra superiore
-	Page properties…	Proprietà pagina…
 	Page setup dialog is not available on this system.	La finestra di dialogo Imposta pagina non è disponibile su questo sistema.
 	Page text	Testo della pagina
-	Page {n}	Pagina {n}
 	Page {page}: {what}.	Pagina {page}: {what}.
 	Page {} has a boundary smaller than 3 or larger than 14400 units	La pagina {} ha un riquadro più piccolo di 3 o più grande di 14400 unità
 	Page {} has transparency but no device-independent blending colour space or PDF/A output intent	La pagina {} ha trasparenze ma nessuno spazio colore di fusione indipendente dal dispositivo né un output intent PDF/A
@@ -4317,12 +4304,9 @@ document scrollbar width	Wide	Larga
 	Recognizing text	Riconoscimento del testo
 	Redacted area	Area oscurata
 	Remove from group	Rimuovi dal gruppo
-	Remove {standard} identification	Rimuovi identificazione {standard}
-	Reset side panels	Ripristina pannelli laterali
 	Save changes to “{name}” before quitting?	Salvare le modifiche a “{name}” prima di uscire?
 	Save copies	Salva copie
 	Search for	Cerca
-	Search results	Risultati della ricerca
 	Select the text it should mark first	Seleziona prima il testo da contrassegnare
 	Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…	Seleziona il formato e l'orientamento della carta dal driver della stampante. Per vassoio, qualità di stampa o altre impostazioni predefinite del driver, usa Proprietà…
 	Separation colour spaces named {} differ in their alternate space or tint transform	Gli spazi colore Separation di nome {} hanno spazio alternativo o trasformazione di tinta diversi
@@ -4353,7 +4337,6 @@ document scrollbar width	Wide	Larga
 	The XMP property {property} in metadata stream {object} should have the value type {type}	La proprietà XMP {property} nel flusso di metadati {object} dovrebbe avere il tipo di valore {type}
 	The XMP property {property} in metadata stream {object}, written {written}, should have the value type {type}	La proprietà XMP {property} nel flusso di metadati {object}, scritta {written}, dovrebbe avere il tipo di valore {type}
 	The browser's print dialog decides copies, two-sided printing and colour.	Copie, stampa fronte/retro e colore si scelgono nella finestra di stampa del browser.
-	The certificate of {} has critical extensions PdfCraft does not recognize, so it is not used to vouch for {}.	Il certificato di {} ha estensioni critiche che PdfCraft non riconosce, quindi non viene usato per garantire {}.
 	The creep moves the innermost sheet's pages too far for this many pages. Reduce Creep.	La compensazione sposta troppo le pagine del foglio più interno per questo numero di pagine. Riduci la compensazione piega.
 	The dock does not allow that change to this panel	L'area di ancoraggio non consente questa modifica al pannello
 	The document changed. Reopen Document Properties to edit the current version.	Il documento è cambiato. Riapri Proprietà documento per modificare la versione attuale.
@@ -4369,36 +4352,27 @@ document scrollbar width	Wide	Larga
 	The prefix and suffix can have at most 128 characters, and no # or >>.	Il prefisso e il suffisso possono avere al massimo 128 caratteri e non possono contenere # o >>.
 	The printer's paper sizes are still being read	I formati carta della stampante sono ancora in lettura
 	The re-read was cancelled; the words are unchanged	La rilettura è stata annullata; le parole non sono cambiate
-	The signature's signed attributes have no content type, which CMS requires; it was read anyway.	Gli attributi firmati della firma non hanno un tipo di contenuto, richiesto da CMS; è stata letta comunque.
-	The signature's signed attributes have no message digest, so the signature does not cover the document.	Gli attributi firmati della firma non hanno un digest del messaggio, quindi la firma non copre il documento.
-	The signature's signed attributes name a content type other than data, so it is not a signature of the document.	Gli attributi firmati della firma indicano un tipo di contenuto diverso da data, quindi non è una firma del documento.
 	The spot colour {} of a DeviceN colour space isn't in its Colorants dictionary	La tinta piatta {} di uno spazio colore DeviceN non è nel suo dizionario Colorants
 	The start number must be at least 1.	Il numero iniziale deve essere almeno 1.
-	The timestamp authority's certificate is not issued for time stamping.	Il certificato dell'autorità di marcatura temporale non è emesso per la marcatura temporale.
 	The trailer has no file identifier (ID)	Il trailer non ha un identificatore del file (ID)
 	There is no document to print.	Non c'è alcun documento da stampare.
-	This document has no text to make bookmarks from.	Questo documento non ha testo da cui creare segnalibri.
 	This document lists no layers to show.	Questo documento non elenca livelli da mostrare.
 	This field is read-only, so it can't be signed.	Questo campo è di sola lettura, quindi non può essere firmato.
 	This script is too long to edit here ({kib} KiB); its start is shown. It is kept as it is.	Questo script è troppo lungo per modificarlo qui ({kib} KiB); ne viene mostrato l'inizio. Resta com'è.
 	This signature carries certification permissions, but the document does not name it as its certification, so it is checked as an approval signature.	Questa firma include autorizzazioni di certificazione, ma il documento non la indica come propria certificazione, quindi viene verificata come firma di approvazione.
-	This signature uses an RSA key shorter than 2048 bits, which is no longer considered strong enough for signatures. It still validates, but it should not be relied on.	Questa firma usa una chiave RSA inferiore a 2048 bit, non più considerata abbastanza robusta per le firme. È ancora convalidata, ma non bisognerebbe farvi affidamento.
 	To page	Alla pagina
 	Toggle fit	Attiva/disattiva adattamento
 	Tool group	Gruppo di strumenti
 	Toolbar	Barra degli strumenti
 	Unpin tab	Sblocca scheda
-	Unspecified	Non specificato
 	Validation	Convalida
 	Working	Elaborazione
 	a Type 3 font has no widths, so its glyphs are spaced by their procedures	un font Type 3 non ha larghezze, quindi i suoi glifi sono spaziati in base alle loro procedure
 	a colour couldn't be computed, so part of the page is painted in a fallback colour	impossibile calcolare un colore, quindi parte della pagina è disegnata con un colore sostitutivo
 	an image's colour table is malformed, so it may be drawn wrongly or not at all	la tabella dei colori di un'immagine non è valida, quindi l'immagine potrebbe essere disegnata male o non comparire
-	bold	grassetto
 	couldn't number {name}: {e}	impossibile numerare {name}: {e}
 	couldn't open {name}: {e}	impossibile aprire {name}: {e}
 	couldn't read {name}: {e}	impossibile leggere {name}: {e}
-	italic	corsivo
 	locked field	campo bloccato
 	part of the content isn't drawn	parte del contenuto non viene disegnata
 	the copy {name} would replace an original	la copia {name} sostituirebbe un originale
@@ -4410,7 +4384,6 @@ document scrollbar width	Wide	Larga
 	the range selects more than {limit} pages	l'intervallo seleziona più di {limit} pagine
 	to (of {n})	a (di {n})
 	two copies would be named {name}	due copie avrebbero il nome {name}
-	{font}, {size} pt	{font}, {size} pt
 	{list} and {last}	{list} e {last}
 	{name} (pinned)	{name} (fissata)
 	{name} already exists	{name} esiste già
@@ -4421,8 +4394,6 @@ document scrollbar width	Wide	Larga
 	{name}: Click to collapse, right-click to edit	{name}: clicca per comprimere, clicca con il tasto destro per modificare
 	{name}: Click to expand	{name}: clicca per espandere
 	{n} pages have render warnings, page {page} first: {what}.	{n} pagine hanno avvisi di rendering, la prima è la pagina {page}: {what}.
-review-suggestion	Replace text	Sostituisci testo
-review-suggestion	Replacement text	Testo sostitutivo
 	100% (opaque)	100% (opaco)
 	3D model (PRC)	Modello 3D (PRC)
 	3D model (U3D)	Modello 3D (U3D)
@@ -4465,7 +4436,6 @@ review-suggestion	Replacement text	Testo sostitutivo
 	Fit: show the whole page inside the size	Adatta: mostra la pagina intera nella dimensione
 	Footer excluded from text selection (% of page height)	Piè di pagina escluso dalla selezione del testo (% dell'altezza della pagina)
 	Full screen fills the screen with one page at a time	Lo schermo intero mostra una pagina alla volta
-	General & Interface	Generali e interfaccia
 	Give these pages their own scale	Assegna a queste pagine una scala propria
 	Group name	Nome gruppo
 	Header and footer text	Testo di intestazione e piè di pagina
@@ -4482,7 +4452,6 @@ review-suggestion	Replacement text	Testo sostitutivo
 	Incomplete export: PdfCraft reached its limit for reading measurements. The file has {n}; any later ones are missing.	Esportazione incompleta: PdfCraft ha raggiunto il limite di lettura delle misure. Il file ne contiene {n}; mancano le eventuali successive.
 	Inherit Zoom	Eredita zoom
 	Instead of {scale}	Invece di {scale}
-	Invert middle-button drag	Inverti trascinamento con il pulsante centrale
 	Items marked {chip} are not available yet.	Gli elementi contrassegnati con {chip} non sono ancora disponibili.
 	Larger Thumbnails	Miniature più grandi
 	Left margin	Margine sinistro
@@ -4494,7 +4463,6 @@ review-suggestion	Replacement text	Testo sostitutivo
 	MB	MB
 	Match each page's orientation	Rispetta l'orientamento di ogni pagina
 	More scales may match than are listed: the list is limited, and the search stops early in a document with very many scales.	Potrebbero corrispondere più scale di quelle elencate: l'elenco è limitato e la ricerca si ferma prima nei documenti con moltissime scale.
-	Navigation rail side	Lato della barra di navigazione
 	New file, page {p}: {pct}% alike	Nuovo file, pagina {p}: simile al {pct}%
 	No matching scale was found among the ones compared; the document has too many scales to compare them all.	Nessuna scala corrispondente tra quelle confrontate; il documento ha troppe scale per confrontarle tutte.
 	No next view	Nessuna vista successiva
@@ -4508,7 +4476,6 @@ review-suggestion	Replacement text	Testo sostitutivo
 	Only web (http, https) and email addresses open, and PdfCraft asks first, as for other links.	Si aprono solo gli indirizzi Web (http, https) ed e-mail, e PdfCraft chiede prima conferma, come per gli altri collegamenti.
 	Open web and email addresses written in the page text	Apri gli indirizzi Web ed e-mail scritti nel testo della pagina
 	Optimizing… unembedding fonts	Ottimizzazione… rimozione dei font incorporati
-	Page Properties	Proprietà pagina
 	Page content	Contenuto della pagina
 	Page length	Lunghezza sulla pagina
 	Page navigation controls	Controlli di navigazione delle pagine
@@ -4518,8 +4485,6 @@ review-suggestion	Replacement text	Testo sostitutivo
 	Page {page}: {reading} {label}	Pagina {page}: {reading} {label}
 	Page {page}: {reason}	Pagina {page}: {reason}
 	Pages {pages}	Pagine {pages}
-	Panning or auto-scrolling with the middle (wheel) button moves the page the other way.	La panoramica e lo scorrimento automatico con il pulsante centrale (rotellina) spostano la pagina nel verso opposto.
-	Paper size	Formato carta
 	PdfCraft can't show 3D models yet	PdfCraft non può ancora mostrare i modelli 3D
 	PdfCraft reached its limit for reading measurements. Any later ones are not listed.	PdfCraft ha raggiunto il limite di lettura delle misure. Le eventuali successive non sono elencate.
 	Picked picture	Immagine scelta
@@ -4551,7 +4516,6 @@ review-suggestion	Replacement text	Testo sostitutivo
 	Snapshot area	Area dell'istantanea
 	Supported files	File supportati
 	Switch to a document tab first	Passa prima alla scheda di un documento
-	Tab Order	Ordine di tabulazione
 	Table cells	Celle della tabella
 	Text box actions	Azioni casella di testo
 	Text drawn as a clipping mask	Testo disegnato come maschera di ritaglio
@@ -4581,9 +4545,6 @@ review-suggestion	Replacement text	Testo sostitutivo
 	Turn off so that only Ctrl+L (⌘L on macOS) leaves full screen, as for a kiosk display.	Disattiva perché solo Ctrl+L (⌘L su macOS) esca dallo schermo intero, ad esempio per uno schermo informativo.
 	Turn off to keep the page display, such as continuous scrolling, in full screen.	Disattiva per mantenere a schermo intero la visualizzazione della pagina, ad esempio lo scorrimento continuo.
 	Unsupported measurements: {n}	Misure non supportate: {n}
-	Use Column Order	Usa ordine delle colonne
-	Use Document Structure	Usa struttura del documento
-	Use Row Order	Usa ordine delle righe
 	Use an existing scale that matches	Usa una scala esistente che corrisponde
 	Vertical offset from centre	Scostamento verticale dal centro
 	Which header and footer:	Quale intestazione e piè di pagina:

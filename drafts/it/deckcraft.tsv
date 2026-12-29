@@ -1976,26 +1976,10 @@
 @plural	{n} contributor|{n} contributors
 @plural	{n} presentation|{n} presentations
 dash style	Dash
-	A save of this presentation is still waiting
-	Accessibility issues
-	Couldn't save {name}: {error}
-	Keep Mouse Cursor Visible
 	Pasted image.png
 	Shape {}
 	Slide {}
 	Text: {text}
-	There are no slides to export
 	AaBbCcDd
 	Automatically preview transitions when selecting them
-	Dark appearance, switch to light
 	DeckCraft
-	Equations currently insert as plain text without formatted math layout.
-	Light appearance, switch to dark
-	No dictionary installed for {lang}. Only common misspellings are checked.
-	Opened presentation
-	Slide recording is not supported yet.
-	Smaller PDF (150 DPI)
-	The file was not saved
-	The presentation changed while Replace Font was open. Close and reopen the dialog.
-	Use From Beginning or From Current Slide to rehearse timings.
-	{name} (opened presentation)
