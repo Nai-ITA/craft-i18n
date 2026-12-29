@@ -1989,3 +1989,28 @@
 @plural	{n} contributor|{n} contributors	{n} collaboratore|{n} collaboratori
 @plural	{n} presentation|{n} presentations	{n} presentazione|{n} presentazioni
 dash style	Dash	Tratto
+
+	A save of this presentation is still waiting	Un salvataggio di questa presentazione è ancora in attesa
+	Accessibility issues	Problemi di accessibilità
+	Couldn't save {name}: {error}	Impossibile salvare {name}: {error}
+	Keep Mouse Cursor Visible	Mantieni visibile il puntatore del mouse
+	Pasted image.png	Immagine incollata.png
+	Shape {}	Forma {}
+	Slide {}	Diapositiva {}
+	Text: {text}	Testo: {text}
+	There are no slides to export	Non ci sono diapositive da esportare
+theme	Appearance	Aspetto
+	AaBbCcDd	AaBbCcDd
+	Automatically preview transitions when selecting them	Mostra automaticamente l'anteprima delle transizioni quando le selezioni
+	Dark appearance, switch to light	Aspetto scuro, passa a quello chiaro
+	DeckCraft	DeckCraft
+	Equations currently insert as plain text without formatted math layout.	Per ora le equazioni vengono inserite come testo semplice, senza layout matematico formattato.
+	Light appearance, switch to dark	Aspetto chiaro, passa a quello scuro
+	No dictionary installed for {lang}. Only common misspellings are checked.	Nessun dizionario installato per {lang}. Vengono controllati solo gli errori di ortografia più comuni.
+	Opened presentation	Presentazione aperta
+	Slide recording is not supported yet.	La registrazione delle diapositive non è ancora supportata.
+	Smaller PDF (150 DPI)	PDF più piccolo (150 DPI)
+	The file was not saved	Il file non è stato salvato
+	The presentation changed while Replace Font was open. Close and reopen the dialog.	La presentazione è cambiata mentre la finestra Sostituisci carattere era aperta. Chiudila e riaprila.
+	Use From Beginning or From Current Slide to rehearse timings.	Usa Dall'inizio o Dalla diapositiva corrente per provare gli intervalli.
+	{name} (opened presentation)	{name} (presentazione aperta)

@@ -398,7 +398,7 @@
 	Characters per line:	Caratteri per riga:
 	Chart	Grafico
 	Chart data	Dati del grafico
-	Chart Design	Grafico Design
+	Chart Design	Progettazione grafico
 	Chart Layouts	Layout grafico
 	Chart Title	Titolo del grafico
 	Chart types	Tipi di grafico
@@ -632,7 +632,7 @@
 	Symbol…	Simbolo…
 	Table direction	Direzione tabella
 	Table gridlines	Griglia della tabella
-	Table styles are edited from Table Design.	Gli stili tabella si modificano da Tabella Design.
+	Table styles are edited from Table Design.	Gli stili tabella si modificano da Progettazione tabella.
 	Task Panes	Riquadri attività
 	Tell me when a document's missing fonts can be downloaded	Avvisami quando i caratteri mancanti di un documento si possono scaricare
 	Template	Modello
@@ -2332,7 +2332,7 @@ template	Letter	Lettera
 	Tab stop position:	Posizione tabulazione:
 	Tab stops to be cleared:	Tabulazioni da cancellare:
 	Table Column Width	Larghezza colonna tabella
-	Table Design	Tabella Design
+	Table Design	Progettazione tabella
 	Table direction:	Direzione tabella:
 	Table Grid	Griglia tabella
 	Table Layout	Tabella Layout
@@ -2825,3 +2825,201 @@ preview	Title	Esempio
 @id	age.nowShort	proprio ora
 @plural	{n} h ago|{n} h ago	{n} h fa|{n} h fa
 @plural	{n} min ago|{n} min ago	{n} min fa|{n} min fa
+
+	<<Selection in document>>	<<Selezione nel documento>>
+	Add Note	Aggiungi nota
+	Add/Edit Bibliography	Aggiungi/Modifica bibliografia
+	Add/Edit Citation	Aggiungi/Modifica citazione
+	Adjust right indent for document grid	Regola il rientro destro in base alla griglia del documento
+	Around	Intorno
+	Automatic space after	Spazio automatico dopo
+	Automatic space before	Spazio automatico prima
+	Block Authors	Blocca autori
+	Borders:	Bordi:
+	Break Latin words at line end	Interrompi le parole latine a fine riga
+	Cap type	Tipo di estremità
+	Character border	Bordo carattere
+	Check your browser for the font download page.	Cerca nel browser la pagina di download del font.
+	Choose an app to open the file with.	Scegli un'app con cui aprire il file.
+	Circle above	Cerchio sopra
+	Collapse the Ribbon	Comprimi la barra multifunzione
+	Comma above	Virgola sopra
+	Comment edits paused. Reopen the comment with the draft.	Modifiche ai commenti in pausa. Riapri il commento con la bozza.
+	Complex script	Scrittura complessa
+	Complex-script language	Lingua a scrittura complessa
+	Compress punctuation at line start	Comprimi la punteggiatura a inizio riga
+	Contextual	Contestuali
+	Contextual Tabs	Schede contestuali
+	Convert Indents to Spaces	Converti rientri in spazi
+	Convert Line Breaks to Paragraphs	Converti interruzioni di riga in paragrafi
+	Convert Spaces to Indentation	Converti spazi in rientri
+	Couldn't make a copy to open: {error}	Impossibile creare una copia da aprire: {error}
+	Couldn't show the app chooser ({error}). Use Save As instead.	Impossibile mostrare la scelta dell'app ({error}). Usa invece Salva con nome.
+	Dash type	Tipo di tratteggio
+	Default (field language)	Predefinita (lingua del campo)
+	Delete Blank Paragraphs	Elimina paragrafi vuoti
+	Devanagari	Devanagari
+	Discretionary	Discrezionali
+	Document Preferences	Preferenze documento
+	Don't check spelling or grammar	Non controllare ortografia e grammatica
+	Dot above	Punto sopra
+	Dot below	Punto sotto
+	Downloading {name}	Download di {name} in corso
+	East Asian language	Lingua dell'Asia orientale
+	East Asian theme font	Font del tema per l'Asia orientale
+	East Asian typography	Tipografia dell'Asia orientale
+	Embedded file	File incorporato
+	Emphasis mark	Segno di enfasi
+	End	Fine
+	Error! Bookmark not defined.	Errore! Il segnalibro non è definito.
+	Error! Reference source not found.	Errore! Origine del riferimento non trovata.
+	Escape	Esc
+	Exit Focus	Esci da Concentrazione
+	Exit Focus (Esc)	Esci da Concentrazione (Esc)
+	Export copy	Esporta copia
+	Export radio choices	Esporta le scelte dei pulsanti di opzione
+	First line (characters)	Prima riga (caratteri)
+	Fit One Page	Adatta a una pagina
+	Hanging punctuation	Punteggiatura sporgente
+	Hidden in web view	Nascosto nella visualizzazione Web
+	Historical	Storiche
+	Ink to Math	Input penna in formula
+	Insert Blank Paragraphs Between	Inserisci paragrafi vuoti in mezzo
+	Kerning for fonts	Crenatura per i font
+	Kinsoku line breaking	Interruzione di riga kinsoku
+	Layout & Properties	Layout e proprietà
+	Left indent (characters)	Rientro sinistro (caratteri)
+	Ligatures	Legature
+	Link Text Box	Collega casella di testo
+	Linked style	Stile collegato
+	List item level	Livello della voce di elenco
+	Markdown Source Text	Testo sorgente Markdown
+	Merge to New Document	Unisci in un nuovo documento
+	Merge to Printer	Unisci e stampa
+	Monospace	Monospazio
+	No line	Nessuna linea
+	Open With shows your system's list of apps to choose from. Save As saves a copy.	Apri con mostra l'elenco di app del sistema tra cui scegliere. Salva con nome salva una copia.
+	Open With…	Apri con…
+	Opening embedded files isn't available on this system yet. Save a copy instead.	L'apertura dei file incorporati non è ancora disponibile su questo sistema. Salva invece una copia.
+	Opening embedded files isn't available on this system yet. You can save a copy.	L'apertura dei file incorporati non è ancora disponibile su questo sistema. Puoi salvare una copia.
+	Paste as Nested Table	Incolla come tabella nidificata
+	Radio choices will become locked labels in the Word copy.	Nella copia Word le scelte dei pulsanti di opzione diventeranno etichette bloccate.
+	Reclaim	Libera spazio
+	Reclaim temporary save backups	Libera lo spazio dei backup temporanei di salvataggio
+	Reclaim temporary save backups?	Liberare lo spazio dei backup temporanei di salvataggio?
+	Remove Extra Spaces	Rimuovi spazi in più
+	Remove Leading Spaces	Rimuovi spazi iniziali
+	Remove Line Breaks	Rimuovi interruzioni di riga
+	Reopen this comment to recover its draft.	Riapri questo commento per recuperarne la bozza.
+	Reset Interface Size	Ripristina dimensioni interfaccia
+	Restart to Update	Riavvia per aggiornare
+	Right indent (characters)	Rientro destro (caratteri)
+	Save as ODT to keep the radio groups editable.	Salva come ODT per mantenere modificabili i gruppi di pulsanti di opzione.
+	Saved {path}	Salvato {path}
+	Select a shape, text box or drawing canvas to format it.	Seleziona una forma, una casella di testo o un'area di disegno per formattarla.
+	Separate Paragraphs	Separa paragrafi
+	Serif	Con grazie
+	Solid line	Linea continua
+	Space after (lines)	Spazio dopo (righe)
+	Space before (lines)	Spazio prima (righe)
+	Space between East Asian and Latin text	Spazio tra testo dell'Asia orientale e testo latino
+	Space between East Asian text and numbers	Spazio tra testo dell'Asia orientale e numeri
+	Statement	Statement
+	Symbol font	Font simboli
+	Table style preview	Anteprima stile tabella
+	Text alignment	Allineamento testo
+	Text effects	Effetti testo
+	Text wrapping	Disposizione testo
+	That is an open document. Choose another name for the embedded file.	È un documento aperto. Scegli un altro nome per il file incorporato.
+	The comment was removed. Its draft could not be saved.	Il commento è stato rimosso. Non è stato possibile salvarne la bozza.
+	The document changed. Choose Export again to confirm the current document.	Il documento è cambiato. Scegli di nuovo Esporta per confermare il documento attuale.
+	The selection changed before the embedded file could be saved. Select the object and try again.	La selezione è cambiata prima che il file incorporato potesse essere salvato. Seleziona l'oggetto e riprova.
+	This comment is resolved. Reopen it to save the draft.	Questo commento è risolto. Riaprilo per salvare la bozza.
+	This kind of file can only be saved, not opened from the document.	Questo tipo di file può essere solo salvato, non aperto dal documento.
+	This object holds {name}.	Questo oggetto contiene {name}.
+	Unlink Citations	Scollega citazioni
+	Update Generated Lists	Aggiorna elenchi generati
+	Zoom to	Zoom
+	[ ] needs at least one character	[ ] richiede almeno un carattere
+	no name on the session bus	nessun nome sul bus di sessione
+	not in Read Mode	non in Modalità di lettura
+	not in a protected document	non in un documento protetto
+	not with tracked changes	non con le revisioni attive
+	only floating connectors in the body text can be glued	si possono agganciare solo i connettori mobili nel corpo del testo
+	only for Markdown (.md) files	solo per i file Markdown (.md)
+	only in Markdown Source	solo in Sorgente Markdown
+	the app chooser reported an error	la scelta dell'app ha segnalato un errore
+	the app chooser's service stopped	il servizio di scelta dell'app si è interrotto
+	the first section has no section before it to link to	la prima sezione non ha una sezione precedente a cui collegarsi
+	the portal closed without answering	il portale si è chiuso senza rispondere
+	{count} previous versions kept beside your documents will be deleted permanently. The saved documents themselves are not touched.	{count} versioni precedenti conservate accanto ai tuoi documenti verranno eliminate definitivamente. I documenti salvati non vengono toccati.
+	{name} (embedded)	{name} (incorporato)
+	{n} characters	{n} caratteri
+	{n} pt and above	{n} pt e oltre
+	{status} (not compared: {items})	{status} (non confrontati: {items})
+	…and {n} more	…e altri {n}
+@plural	{n} font not installed|{n} fonts not installed	{n} font non installato|{n} font non installati
+@plural	…and {n} more|…and {n} more	…e {n} altro|…e altri {n}
+kerningThreshold	Points and above	Punti e oltre
+	A window for “{name}” could not be opened, so that document has no window.	Impossibile aprire una finestra per “{name}”, quindi quel documento non ha una finestra.
+	AI apps on this computer connect through `wordcraft-cli mcp` given WordCraft's agent folders as its roots (Documents/ArtCraft/Agents/WordCraft, unless WordCraft's settings file names others), and open and save files only there.	Le app di IA su questo computer si collegano tramite `wordcraft-cli mcp`, con le cartelle degli agenti di WordCraft come radici (Documents/ArtCraft/Agents/WordCraft, salvo che il file di impostazioni di WordCraft ne indichi altre), e aprono e salvano file solo lì.
+	Adjust spaces when pasting after punctuation	Regola gli spazi quando incolli dopo la punteggiatura
+	Agents can't open or save files: there is no agent folder. Choose one below.	Gli agenti non possono aprire o salvare file: non c'è una cartella degli agenti. Scegline una qui sotto.
+	Agents can't open or save files: {error}	Gli agenti non possono aprire o salvare file: {error}
+	An export is still in progress. Try again when it finishes.	Un'esportazione è ancora in corso. Riprova quando è terminata.
+	Animation effects are turned off because the window is drawn using software rendering.	Gli effetti di animazione sono disattivati perché la finestra viene disegnata con il rendering software.
+	Applies to new and opened documents. Saved document zoom takes priority unless you override it.	Si applica ai documenti nuovi e aperti. Lo zoom salvato nel documento ha la precedenza, a meno che tu non scelga di ignorarlo.
+	Built-in language data: {languages}	Dati linguistici integrati: {languages}
+	Change to Level {n}	Passa al livello {n}
+	Check box	Casella di controllo
+	Choose a paper size from the selected printer.	Scegli un formato carta della stampante selezionata.
+	Choose date	Scegli data
+	Choose item	Scegli elemento
+	Comment on: {text}	Commento su: {text}
+	Content controls	Controlli contenuto
+	Copied the document path	Percorso del documento copiato
+	Could not open printer properties: {error}	Impossibile aprire le proprietà della stampante: {error}
+	Couldn't copy the document path.	Impossibile copiare il percorso del documento.
+	Default document zoom:	Zoom predefinito dei documenti:
+	Default local file location:	Percorso predefinito dei file locali:
+	Defaults were kept. Choose a date format to save new defaults.	I valori predefiniti sono stati mantenuti. Scegli un formato data per salvarne di nuovi.
+	Delete All Comments in Document	Elimina tutti i commenti nel documento
+	Delete All Resolved Comments	Elimina tutti i commenti risolti
+	Edit Chart Title	Modifica titolo grafico
+	Edit Title…	Modifica titolo…
+	Expand Selection	Espandi selezione
+	File not found	File non trovato
+	Glow opacity	Opacità alone
+	Glow size	Dimensione alone
+	Gujarati	Gujarati
+	Highlighter off	Evidenziatore disattivato
+	Highlighter off: {error}	Evidenziatore disattivato: {error}
+	Invalid date format. Default was not changed.	Formato data non valido. Il valore predefinito non è stato modificato.
+	LaTeX	LaTeX
+	Let AI agents use this window	Consenti agli agenti IA di usare questa finestra
+	Not set: the system's choice	Non impostato: scelta del sistema
+	On: words pasted right after . ! or ? get the missing space in front of them. Turn it off to paste code, addresses or data exactly as copied.	Attivo: le parole incollate subito dopo . ! o ? ricevono lo spazio mancante davanti. Disattivalo per incollare codice, indirizzi o dati esattamente come sono stati copiati.
+	Only you can change these settings: a click or key an automation client sends doesn't count.	Solo tu puoi modificare queste impostazioni: un clic o un tasto inviato da un client di automazione non conta.
+	Open, and Save As for a document you have not saved yet, start in this folder.	Apri, e Salva con nome per un documento non ancora salvato, partono da questa cartella.
+	Override zoom saved in documents	Ignora lo zoom salvato nei documenti
+	Printer Properties…	Proprietà stampante…
+	Radio choice	Scelta del pulsante di opzione
+	Screen only. Subpixel smoothing makes the edges of page text finer sideways, with faint colour in them, and takes longer to draw. Printing and exports are unchanged.	Solo sullo schermo. Lo smussamento subpixel rende più nitidi in orizzontale i bordi del testo della pagina, con una lieve sfumatura di colore, e richiede più tempo per il disegno. Stampa ed esportazioni non cambiano.
+	Screen text smoothing:	Smussamento del testo sullo schermo:
+	Shadow angle	Angolo ombra
+	Shadow blur	Sfocatura ombra
+	Shadow distance	Distanza ombra
+	Shadow opacity	Opacità ombra
+	Skip blank paragraphs	Salta paragrafi vuoti
+	Sort Paragraphs	Ordina paragrafi
+	Text Width	Larghezza testo
+	The document changed while the file dialog was open.	Il documento è cambiato mentre la finestra di dialogo dei file era aperta.
+	The document is no longer on the recent list.	Il documento non è più nell'elenco dei recenti.
+	The driver did not return settings for the selected printer.	Il driver non ha restituito le impostazioni della stampante selezionata.
+	The selection changed while this dialog was open. Cancel, select the paragraphs and sort again.	La selezione è cambiata mentre questa finestra di dialogo era aperta. Annulla, seleziona i paragrafi e ordina di nuovo.
+	The selection changed while this dialog was open. Cancel, then choose Edit Title again.	La selezione è cambiata mentre questa finestra di dialogo era aperta. Annulla, poi scegli di nuovo Modifica titolo.
+	This link is not a valid web or email address	Questo collegamento non è un indirizzo Web o e-mail valido
+	Unicode	Unicode
+	Update ready. Choose Restart to Update on the status bar.	Aggiornamento pronto. Scegli Riavvia per aggiornare nella barra di stato.
+	Use document zoom	Usa lo zoom del documento
+	{name}, {folder}, {column} {date}	{name}, {folder}, {column} {date}
